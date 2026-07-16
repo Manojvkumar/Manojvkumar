@@ -5,6 +5,9 @@ Software Engineer | Android Platform Developer | AI Automation Engineer
 </h3>
 
 <p align="center">
+  <a href="https://manojvkumar.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-manojvkumar.github.io-6c63ff?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="mailto:manojkumarv9201@gmail.com">
     <img src="https://img.shields.io/badge/Email-manojkumarv9201%40gmail.com-red?style=for-the-badge&logo=gmail" />
   </a>
@@ -28,12 +31,12 @@ Currently, I work on **Android Framework / Enterprise Android Devices**, focusin
 
 - AOSP and Android Framework development
 - Android Recovery and OTA workflows
-- AB mode update validation
+- A/B mode update validation
 - Platform-level debugging and issue triage
 - AI-powered Android log analysis automation
 - Jira-based issue analysis and automation
 
-I have built **GenAI-powered log analysis workflows** that reduced Android issue investigation time from **10–15 hours to 1–2 hours** across framework and component teams.
+I have built **GenAI-powered log analysis workflows** that reduced Android issue investigation time from **10–15 hours to 1–2 hours (~90% reduction)** across framework and component teams.
 
 ---
 
@@ -43,6 +46,7 @@ I have built **GenAI-powered log analysis workflows** that reduced Android issue
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -61,7 +65,7 @@ I have built **GenAI-powered log analysis workflows** that reduced Android issue
 - Android Components
 - Android Recovery
 - OTA Updates
-- AB Mode Updates
+- A/B Mode Updates
 - Logcat Analysis
 - Bugreport Analysis
 - Kernel Logs
@@ -110,8 +114,7 @@ I have built **GenAI-powered log analysis workflows** that reduced Android issue
 
 #### Key Responsibilities & Contributions
 
-- Worked on **AOSP, Android Framework, Android Recovery, OTA workflows, AB mode updates**, and platform-level debugging for enterprise Android devices.
-- Developed platform-level features and validation logic for enterprise Android update flows.
+- Developed platform-level features and validation logic for enterprise Android update flows, including AOSP/Framework work, Android Recovery, OTA, and A/B mode update handling.
 - Collaborated with Android Framework, Audio, Battery, NFC, Stability, and component teams to improve debugging and issue triage.
 - Automated Android log analysis using GenAI and agentic workflows to reduce manual investigation time.
 
@@ -147,7 +150,7 @@ Built a **GenAI-powered Android log analysis automation system** to summarize lo
   - Report Generator
 - Integrated **Jira APIs** to analyze 250+ existing and new Jira issues.
 - Generated Jira-ready summaries, comments, RCA reports, and suggested fixes.
-- Reduced issue investigation time from **10–15 hours to 1–2 hours**.
+- Reduced issue investigation time from **10–15 hours to 1–2 hours (~90% reduction)**.
 
 ---
 
@@ -171,7 +174,7 @@ Developed and deployed **LED-based notification support in Android Recovery Mode
 
 ### Serial Number-Based OTA Update Validation
 
-**Technologies:** AOSP, Android Recovery, OTA, AB Mode, C/C++, Device Properties
+**Technologies:** AOSP, Android Recovery, OTA, A/B Mode, C/C++, Device Properties
 
 Implemented validation logic to restrict OS updates to authorized customer-specific enterprise devices.
 
@@ -180,7 +183,7 @@ Implemented validation logic to restrict OS updates to authorized customer-speci
 - Designed serial number and device property validation logic.
 - Enabled validation across:
   - OTA update flow
-  - AB mode update flow
+  - A/B mode update flow
   - Recovery mode update flow
 - Used configuration-based checks for device properties and serial numbers.
 - Improved device security, update governance, and customer-specific deployment control.
@@ -201,8 +204,8 @@ Implemented validation logic to restrict OS updates to authorized customer-speci
 
 ## 🏅 Certifications
 
-- Microsoft Certified: **Azure Fundamentals AZ-900**
-- MTA: **Introduction to Programming Using HTML and CSS**
+- Microsoft Certified: **Azure Fundamentals (AZ-900)** — 2023
+- **AI White Belt L1 V1** — Tech Mahindra — 2025
 
 ---
 
@@ -238,6 +241,7 @@ Implemented validation logic to restrict OS updates to authorized customer-speci
 
 ## 📫 Connect With Me
 
+- Portfolio: [manojvkumar.github.io](https://manojvkumar.github.io/)
 - Email: **manojkumarv9201@gmail.com**
 - LinkedIn: [linkedin.com/in/manoj-kumar-v-0ab885236](https://linkedin.com/in/manoj-kumar-v-0ab885236)
 - GitHub: [github.com/Manojvkumar](https://github.com/Manojvkumar)
